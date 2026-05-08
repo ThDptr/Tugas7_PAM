@@ -6,6 +6,12 @@ Aplikasi Catatan Modern dengan tema elegan **Hitam, Emas, dan Putih** serta inte
 - **Nama**: Tengku Hafid Diraputra
 - **NIM**: 123140043
 ---
+## Visual
+### vidio
+[Klik untuk menonton video](https://drive.google.com/file/d/17jp_2skMX1B_05eF5n-W7sDKrlNJLUfr/view?usp=sharing)
+
+### SS
+![Screenshot App](Screenshot_20260505_102957.png)
 
 ---
 ## Fitur Utama
